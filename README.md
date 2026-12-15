@@ -25,7 +25,7 @@ Anableps brings everything together in one intuitive interface:
 
 ## Team
 
-- **Jean-Sébastien Giroux**, Co-founder · [LinkedIn](https://www.linkedin.com/in/jeansebgiroux)
+- **Jean-Sébastien Giroux**, Co-founder & CEO · [LinkedIn](https://www.linkedin.com/in/jeansebgiroux)
 - **Thomas Forest**, Co-founder · [LinkedIn](https://www.linkedin.com/in/thomas-forest-8418a8250)
 - **Jean Ombeni**, Co-founder · [LinkedIn](https://www.linkedin.com/in/jean-ombeni)
 
