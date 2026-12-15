@@ -23,6 +23,10 @@ Anableps brings everything together in one intuitive interface:
 - **AI agent:** add an AI agent to ask questions and get deeper insights from the forecast results.
 -->
 
-Founded by Jean-Sébastien Giroux, Thomas Forest and Jean Ombeni.
+## Team
 
-Based in Montréal, Québec, Canada.
+- **Jean-Sébastien Giroux**, Co-founder · [LinkedIn](https://www.linkedin.com/in/jeansebgiroux)
+- **Thomas Forest**, Co-founder · [LinkedIn](https://www.linkedin.com/in/thomas-forest-8418a8250)
+- **Jean Ombeni**, Co-founder · [LinkedIn](https://www.linkedin.com/in/jean-ombeni)
+
+📍 Montréal, Québec, Canada
