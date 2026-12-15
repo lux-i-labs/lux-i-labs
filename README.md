@@ -11,7 +11,7 @@ Lux-I sharpens numerical weather prediction maps and delivers actionable forecas
 
 We're building a platform that brings high-resolution weather forecasts and event insights together in one intuitive interface, tailored to each user's needs. More details coming soon.
 
-Interested in early access or a conversation? Reach out at [your email].
+Interested in early access or a conversation? Reach out at jean-sebastien.giroux@lux-i.com.
 
 <!--
 ## Our product: Anableps
